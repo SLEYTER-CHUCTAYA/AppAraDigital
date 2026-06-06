@@ -1,0 +1,18 @@
+# Ignore everything by default
+*
+
+# Allow these directories
+!Backend/
+!Backend/**
+!Fronted/
+!Fronted/**
+!.gitignore
+!README.md
+
+# Ignore Python cache, environments, and environment secrets
+**/__pycache__/
+**/*.pyc
+Backend/venv/
+Backend/.env
+Fronted/node_modules/
+Fronted/dist/
