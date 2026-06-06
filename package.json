@@ -1,0 +1,14 @@
+{
+  "name": "sistema-archivos-root",
+  "private": true,
+  "workspaces": [
+    "Fronted",
+    "BackendNode"
+  ],
+  "scripts": {
+    "dev": "cd BackendNode && npm run dev",
+    "build": "cd Fronted && npm install && npm run build",
+    "preview": "cd Fronted && npm run preview",
+    "start": "cd BackendNode && npm start"
+  }
+}

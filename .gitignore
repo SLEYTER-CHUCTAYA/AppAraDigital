@@ -6,6 +6,9 @@
 !Backend/**
 !Fronted/
 !Fronted/**
+!package.json
+!BackendNode/
+!BackendNode/**
 !.gitignore
 !README.md
 
@@ -16,3 +19,7 @@ Backend/venv/
 Backend/.env
 Fronted/node_modules/
 Fronted/dist/
+
+# Ignore BackendNode artifacts
+BackendNode/node_modules/
+BackendNode/.env
